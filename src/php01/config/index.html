@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <form action="result.php" method="post">
+    <label>お名前：</label><input type="text" name="name">
+    <br>
+    <label>ご希望商品：</label>
+    <input type="radio" name="goods" value="Aセット"><label>Aセット</label>
+    <input type="radio" name="goods" value="Bセット"><label>Bセット</label>
+    <input type="radio" name="goods" value="Cセット"><label>Cセット</label>
+    <br>
+    <label>注文数：</label><input type="number" name="order">
+    <br>
+    <input type="submit" name="submit" value="送信" />
+  </form>
+</body>
+</html>
